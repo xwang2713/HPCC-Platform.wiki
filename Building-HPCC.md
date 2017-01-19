@@ -29,6 +29,8 @@ or the equivalent for your distro.
 
 ## CMake
 
+The minimum version of Cmake required to build the HPCC Platform is 3.3.2 on Linux.  If your system does not supply an adequate version of cmake in its repositories, you may download it [here at cmake.org](https://cmake.org/download/). 
+
 When building with CMake, it is recommended to create a separate directory for the built files. You can create it either inside the source tree or outside, depends much on personal preference. I'll assume you're creating it outside. If your source is under, say, `~/hpcc/src`, create a build directory outside of the tree at `~/hpcc/build`.
 
 Now you need to run CMake to populate your build directory with Makefiles and special configuration to build HPCC, packages, tests, etc.
